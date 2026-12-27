@@ -65,15 +65,3 @@ The `FY_2026-2027_LOAN_DATA.xlsx` file contains four sheets:
 
 ### 5. Monthly Peak
 * **Highest Login & Disbursal Month:** September 2026 (**109 logins**, **69 disbursed**), followed by June 2026 (**98 logins**, **59 disbursed**) and August 2026 (**95 logins**, **58 disbursed**).
-
----
-
-## Tools & Skills Used
-* **Microsoft Excel:** Data cleaning, calculated TAT/SLA metrics, summary tables, KPI tracking, and dashboard design.
-* **Domain Focus:** Retail lending / DSA operations, MIS reporting, SLA monitoring, and funnel analysis.
-
----
-
-## Author
-**Eklavaya Pandey**  
-GitHub: [@eklavayapandey](https://github.com/eklavayapandey)
